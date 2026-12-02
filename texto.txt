@@ -1,2 +1,6 @@
 Criação de um ficheiro txt
+<<<<<<< HEAD
 linha2 branch teste1
+=======
+linha2 branch teste2
+>>>>>>> teste2
